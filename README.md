@@ -12,13 +12,13 @@ public class Program
         {
             {
                 "Introduction",
-                "Im'm a software developer, interested in " +
+                "I'm a software developer, interested in " +
                 "building practical software and continuously " +
                 "improving my engineering skills."
             },
             {
                 "Technologies",
-                "C# · .NET · SQL Server · JavaScript"
+                "C# · .NET · JavaScript · SQL Server"
             }
         };
         foreach (var section in sections)
@@ -34,4 +34,7 @@ public class Program
 ```
 
 ### Links
-[Website](https://www.meysam-hosseini.ir) - [Email](mailto:hosdvo@yahoo.com) - [LinkedIn](https://linkedin.com/in/hosdvo) - [GitHub](https://www.github.com/hosdvo)
+[![Website](https://img.shields.io/badge/Website-gray)](https://www.meysam-hosseini.ir)
+[![Email](https://img.shields.io/badge/Email-purple)](mailto:hosdvo@yahoo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue)](https://linkedin.com/in/hosdvo)
+[![GitHub](https://img.shields.io/badge/GitHub-red)](https://www.github.com/hosdvo)
